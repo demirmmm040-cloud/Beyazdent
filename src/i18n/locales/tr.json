@@ -1,0 +1,466 @@
+{
+  "seo": {
+    "title": "Beyazdent Ağız ve Diş Sağlığı Polikliniği | Gaziantep",
+    "description": "Beyazdent Ağız ve Diş Sağlığı Polikliniği, Gaziantep Şahinbey Binevler'de ağız ve diş sağlığı hizmetleri sunmaktadır. Randevu ve iletişim için bize ulaşın.",
+    "ogTitle": "Beyazdent Ağız ve Diş Sağlığı Polikliniği | Gaziantep",
+    "ogDescription": "Beyazdent Ağız ve Diş Sağlığı Polikliniği, Gaziantep Şahinbey Binevler'de modern diş hekimliği hizmetleri sunmaktadır."
+  },
+  "brand": {
+    "logoAria": "Beyazdent Ağız ve Diş Sağlığı Polikliniği Ana Sayfa",
+    "subtitle": "AĞIZ VE DİŞ SAĞLIĞI POLİKLİNİĞİ"
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkımızda",
+    "doctors": "Hekimlerimiz",
+    "treatments": "Tedavilerimiz",
+    "gallery": "Galeri",
+    "contact": "İletişim",
+    "bookCta": "Randevu Al",
+    "bookCtaMobile": "Randevu Oluştur",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "ariaLabel": "Ana Navigasyon",
+    "mobileAriaLabel": "Mobil Menü",
+    "languageLabel": "Dil Seçimi"
+  },
+  "hero": {
+    "imageAlt": "Beyazdent Ağız ve Diş Sağlığı Polikliniği dış cephe görünümü, Gaziantep Şahinbey",
+    "kicker": "Gaziantep Beyazdent Ağız ve Diş Sağlığı Polikliniği",
+    "headline": "Gülüşünüzdeki Güven, Beyazdent'te Başlar.",
+    "description": "Modern diş hekimliği uygulamaları ve hasta odaklı yaklaşımımızla sağlıklı gülüşler için yanınızdayız.",
+    "bookBtn": "Randevu Oluştur",
+    "whatsappBtn": "WhatsApp ile İletişime Geç",
+    "addressLabel": "Poliklinik Adresi",
+    "addressShort": "Binevler, Şahinbey / Gaziantep",
+    "phoneLabel": "İletişim Telefonu",
+    "doctorsLabel": "Hekim Kadromuz"
+  },
+  "videos": {
+    "kicker": "Klinik Video Turu",
+    "title": "Beyazdent Atmosferini Hareketli Görüntülerle Keşfedin",
+    "subtitle": "Kliniğimizin girişinden tedavi odalarına kadar uzanan özenli mimarisini ve hasta karşılama yaklaşımımızı yakından görün.",
+    "closeModal": "Video penceresini kapat",
+    "previewBadge": "Klinik Tanıtım Önizlemesi",
+    "previewText": "Kliniğimizin tanıtım videosu eklendiğinde bu alanda doğrudan oynatılacaktır. Polikliniğimiz hakkında bilgi almak veya randevu talep etmek için aşağıdaki bağlantıları kullanabilirsiniz.",
+    "bookBtn": "Randevu Oluştur",
+    "askWhatsappBtn": "WhatsApp ile Sor",
+    "items": {
+      "video-1": {
+        "title": "Beyazdent'i Yakından Tanıyın",
+        "subtitle": "Poliklinik girişimiz, danışma alanımız ve hasta karşılama düzenimiz.",
+        "durationLabel": "Klinik Tanıtımı"
+      },
+      "video-2": {
+        "title": "Kliniğimizden Görüntüler",
+        "subtitle": "Şahinbey Binevler’deki ferah bekleme alanı ve klinik atmosferimiz.",
+        "durationLabel": "İç Mekân Turu"
+      },
+      "video-3": {
+        "title": "Sağlıklı Gülüşlere Yolculuk",
+        "subtitle": "Gün ışığı alan tedavi odalarımız ve özenli klinik süreçlerimiz.",
+        "durationLabel": "Tedavi Alanları"
+      }
+    }
+  },
+  "about": {
+    "imageAlt": "Beyazdent Ağız ve Diş Sağlığı Polikliniği iç mekân giriş holü",
+    "locationTag": "Binevler · Şahinbey / Gaziantep",
+    "imageCaption": "Ferah ve Doğal Klinik Ortamı",
+    "kicker": "Biz Kimiz",
+    "title": "Gülüşünüz Bizim İçin Değerli",
+    "description": "Beyazdent Ağız ve Diş Sağlığı Polikliniği olarak hastalarımızın ihtiyaçlarını ön planda tutan, kişiye özel ve özenli bir tedavi yaklaşımını benimsiyoruz. Modern diş hekimliği uygulamalarını hasta memnuniyetiyle bir araya getirerek sağlıklı gülüşler için çalışıyoruz.",
+    "pillars": [
+      {
+        "title": "Kişiye Özel Yaklaşım",
+        "description": "Her hastamızın ağız ve diş yapısını ayrıntılı olarak değerlendiriyor, bireysel ihtiyaçlara uygun tedavi seçenekleri sunuyoruz."
+      },
+      {
+        "title": "Hasta Odaklı Hizmet",
+        "description": "Muayene ve tedavi sürecinin her adımında açık iletişim kurarak hastalarımızın kendilerini güvende hissetmelerini önemsiyoruz."
+      },
+      {
+        "title": "Özenli Tedavi Süreci",
+        "description": "Güncel diş hekimliği uygulamalarını titiz çalışma disiplini ve klinik hijyen standartlarıyla bir araya getiriyoruz."
+      }
+    ]
+  },
+  "doctors": {
+    "kicker": "Hekim Kadromuz",
+    "title": "Hekimlerimizle Tanışın",
+    "subtitle": "Polikliniğimizde tedavi planlamalarınız, deneyimli diş hekimlerimiz tarafından bireysel değerlendirme ile gerçekleştirilir.",
+    "portraitLabel": "Hekim Portresi Alanı",
+    "eduLabel": "Eğitim Bilgileri",
+    "specLabel": "Uzmanlık / Uygulama Alanları",
+    "expLabel": "Mesleki Deneyim",
+    "bookBtn": "Muayene Randevusu Talep Et",
+    "items": {
+      "dt-huseyin-beyazkaya": {
+        "title": "Diş Hekimi",
+        "education": "Eğitim bilgileri klinik tarafından eklenecektir.",
+        "specialties": "İlgi ve uygulama alanları klinik tarafından eklenecektir.",
+        "experience": "Mesleki deneyim bilgileri klinik tarafından eklenecektir.",
+        "bio": "Beyazdent Ağız ve Diş Sağlığı Polikliniği'nin kurucu hekimlerinden Dt. Hüseyin Beyazkaya; implantoloji, sabit protezler ve kapsamlı ağız rehabilitasyonu alanlarındaki klinik çalışmalarıyla öne çıkmaktadır. Her hastasının ağız yapısını bütüncül bir bakış açısıyla değerlendirerek uzun ömürlü, fonksiyonel ve estetik çözümler üretmeyi hedefler; sakin, şeffaf ve güven veren bir tedavi deneyimi sunmaya özen gösterir."
+      },
+      "dt-emre-turan": {
+        "title": "Diş Hekimi",
+        "education": "Eğitim bilgileri klinik tarafından eklenecektir.",
+        "specialties": "İlgi ve uygulama alanları klinik tarafından eklenecektir.",
+        "experience": "Mesleki deneyim bilgileri klinik tarafından eklenecektir.",
+        "bio": "Beyazdent Ağız ve Diş Sağlığı Polikliniği'nde görev yapan Dt. Emre Turan; gülüş tasarımı, zirkonyum restorasyonlar, estetik dolgu ve kanal tedavisi uygulamalarına odaklanmaktadır. Doğal diş dokusunu korumayı merkeze alan yaklaşımıyla hastalarının beklentilerini ayrıntılı biçimde dinler; özellikle diş hekimi kaygısı yaşayan hastalar için rahatlatıcı iletişimi ve titiz çalışmasıyla dikkat çeker."
+      }
+    }
+  },
+  "treatments": {
+    "kicker": "Tedavilerimiz",
+    "title": "Size Özel Diş Sağlığı Çözümleri",
+    "tabsAriaLabel": "Tedavi kategorileri",
+    "categories": {
+      "all": "Tümü",
+      "aesthetic": "Estetik & Protetik",
+      "surgical": "Cerrahi & İmplant",
+      "preventive": "Koruyucu & Genel"
+    },
+    "detailsLink": "Detayları İncele",
+    "modal": {
+      "closeAria": "Tedavi detay penceresini kapat",
+      "aboutTitle": "Tedavi Hakkında",
+      "stepsTitle": "Genel Uygulama Aşamaları",
+      "closeBtn": "Kapat",
+      "bookThisBtn": "Bu Tedavi İçin Randevu Talep Et"
+    },
+    "items": {
+      "implant-tedavisi": {
+        "name": "İmplant Tedavisi",
+        "shortDescription": "Eksik dişlerin fonksiyon ve estetiğini desteklemek amacıyla çene kemiğine uygulanan titanyum kök çözümleri.",
+        "detailedDescription": "İmplant tedavisi, tek veya çoklu diş eksikliklerinde doğal diş kökünü taklit eden yapay köklerin çene kemiğine yerleştirilmesi ve üzerine uygun protezlerin planlanması sürecidir. Her hastanın kemik yapısı ve genel sağlık durumu muayene sonrasında değerlendirilir.",
+        "processSteps": [
+          "Klinik muayene ve radyografik değerlendirme",
+          "Kişiye özel cerrahi ve protez planlaması",
+          "İmplant uygulaması ve iyileşme sürecinin takibi",
+          "Üst yapı (kuron/protez) aşamalarının tamamlanması"
+        ],
+        "consultationNote": "İmplant uygunluğu; çene kemiği yoğunluğu, diş eti sağlığı ve sistemik durumunuz hekim muayenesi ile değerlendirildikten sonra belirlenir."
+      },
+      "zirkonyum-kaplama": {
+        "name": "Zirkonyum Kaplama",
+        "shortDescription": "Doğal diş görünümüne uyumlu, ışık geçirgenliği yüksek ve doku dostu sabit protez restorasyonları.",
+        "detailedDescription": "Zirkonyum altyapılı porselen kaplamalar, metal içermeyen yapıları sayesinde diş eti kenarında koyu renk yansıması oluşturmadan estetik ve fonksiyonel restorasyon imkânı sunar.",
+        "processSteps": [
+          "Dişlerin klinik değerlendirmesi ve renk seçimi",
+          "Ölçü alınması ve laboratuvar tasarım süreci",
+          "Prova aşaması ile uyum ve estetik kontrolü",
+          "Kalıcı yapıştırma ve bakım bilgilendirmesi"
+        ],
+        "consultationNote": "Hangi kaplama materyalinin uygun olduğu diş yapısı ve kapanış ilişkisi incelenerek kararlaştırılır."
+      },
+      "dis-beyazlatma": {
+        "name": "Diş Beyazlatma",
+        "shortDescription": "Diş minesinde zamanla oluşan renklenmelerin hekim kontrolünde açılmasına yönelik estetik uygulamalar.",
+        "detailedDescription": "Ofis tipi veya ev tipi seçeneklerle uygulanan diş beyazlatma işlemleri, diş yüzeyindeki dış ve iç kaynaklı renklenmelerin tonunu açmayı amaçlar. İşlem öncesinde diş taşı temizliği ve mine kontrolü yapılır.",
+        "processSteps": [
+          "Renk analizi ve diş eti sağlığı kontrolü",
+          "Gerekli görülürse yüzey temizliği",
+          "Koruyucu bariyer eşliğinde beyazlatma uygulaması",
+          "Sonrası için beslenme ve bakım önerileri"
+        ],
+        "consultationNote": "Elde edilecek ton açılması kişinin mine yapısına ve renklenmenin kaynağına göre farklılık gösterebilir."
+      },
+      "gulus-tasarimi": {
+        "name": "Gülüş Tasarımı",
+        "shortDescription": "Yüz oranları, diş formu ve diş eti dengesi gözetilerek planlanan bütüncül estetik diş hekimliği süreci.",
+        "detailedDescription": "Gülüş tasarımı; hastanın yüz hatları, dudak hareketleri ve beklentileri doğrultusunda bir veya birden fazla estetik ve koruyucu işlemin bir arada planlandığı kişiselleştirilmiş bir yaklaşımdır.",
+        "processSteps": [
+          "Fotoğraf ve klinik ölçümlerle analiz",
+          "Diş eti ve diş dizilimi uyumunun planlanması",
+          "Gerekli estetik veya protetik uygulamaların aşamalandırılması",
+          "Kontrol ve son düzenlemeler"
+        ],
+        "consultationNote": "Planlama içeriği tamamen hastanın mevcut diş sağlığı ve beklentilerine göre bireysel olarak oluşturulur."
+      },
+      "ortodonti": {
+        "name": "Ortodonti",
+        "shortDescription": "Çapraşık dişlerin ve çene kapanış uyumsuzluklarının düzenlenmesine yönelik tel veya şeffaf plak tedavileri.",
+        "detailedDescription": "Ortodontik tedaviler hem estetik dizilimi hem de çiğneme fonksiyonunu desteklemek amacıyla dişlerin kontrollü kuvvetlerle ideal konumlarına yönlendirilmesini kapsar.",
+        "processSteps": [
+          "Klinik ve radyografik ortodontik analiz",
+          "Metal/estetik braket veya şeffaf plak seçeneklerinin değerlendirilmesi",
+          "Düzenli aralıklarla kontrol ve aktivasyon randevuları",
+          "Tedavi sonrası pekiştirme (retainer) dönemi"
+        ],
+        "consultationNote": "Tedavi süresi yaşa, çapraşıklık derecesine ve seçilen yönteme göre değişiklik gösterir."
+      },
+      "kanal-tedavisi": {
+        "name": "Kanal Tedavisi",
+        "shortDescription": "İlerlemiş çürük veya travma nedeniyle etkilenen diş siniri dokusunun temizlenerek dişin korunması işlemi.",
+        "detailedDescription": "Endodontik tedavi olarak da bilinen kanal tedavisi, iltihaplanmış veya hasar görmüş pulpa dokusunun kök kanallarından uzaklaştırılması, kanalların şekillendirilip sızdırmaz şekilde doldurulması işlemidir.",
+        "processSteps": [
+          "Röntgen ile kök kanallarının incelenmesi",
+          "Lokal anestezi altında kanalların temizlenmesi",
+          "Kök kanallarının biyouyumlu materyallerle doldurulması",
+          "Üst yapının dolgu veya kaplama ile restore edilmesi"
+        ],
+        "consultationNote": "Kanal tedavisinin seans sayısı dişin kök yapısı ve enfeksiyon durumuna bağlı olarak hekim tarafından belirlenir."
+      },
+      "dis-eti-tedavileri": {
+        "name": "Diş Eti Tedavileri",
+        "shortDescription": "Diş taşlarının temizlenmesi ve diş eti hastalıklarının önlenmesi ile yönetilmesine yönelik periodontal bakım.",
+        "detailedDescription": "Diş eti sağlığı, doğal dişlerin ve yapılan restorasyonların uzun ömürlü olmasının temelidir. Diş taşı temizliği, küretaj ve düzenli kontrollerle diş eti dokusunun sağlığı desteklenir.",
+        "processSteps": [
+          "Diş eti cep ölçümü ve kanama/plak değerlendirmesi",
+          "Ultrasonik cihazlarla diş taşı ve plak temizliği",
+          "Gerekli durumlarda kök yüzeyi düzleştirme işlemi",
+          "Kişiye özel ağız hijyeni eğitimi ve periyodik takip"
+        ],
+        "consultationNote": "Düzenli diş hekimi kontrolleri, diş eti hassasiyetinin erken dönemde fark edilmesine yardımcı olur."
+      },
+      "cocuk-dis-hekimligi": {
+        "name": "Çocuk Diş Hekimliği",
+        "shortDescription": "Çocuklar için özel tasarlanmış kliniğimizde süt ve daimi dişlerin korunmasına yönelik nazik yaklaşımlar.",
+        "detailedDescription": "Polikliniğimizde çocuk hastalarımız için özel olarak hazırlanmış renkli ve sıcak bir tedavi odası bulunmaktadır. Koruyucu flor/fissür örtücü uygulamalar ve süt dişi tedavileri çocuğun yaşına uygun iletişimle gerçekleştirilir.",
+        "processSteps": [
+          "Çocuğun klinik ortamına alışmasını sağlayan tanışma muayenesi",
+          "Süt ve daimi dişlerin gelişim kontrolü",
+          "Koruyucu uygulamalar veya gerekli dolgu/tedavi işlemleri",
+          "Aile ve çocuk için diş fırçalama alışkanlığı rehberliği"
+        ],
+        "consultationNote": "İlk diş hekimi ziyaretinin erken yaşta yapılması çocukların kliniğe olumlu bir başlangıç yapmasını kolaylaştırır."
+      },
+      "dis-dolgusu": {
+        "name": "Diş Dolgusu",
+        "shortDescription": "Çürük veya kırık nedeniyle doku kaybı yaşayan dişlerin diş rengindeki kompozit materyallerle onarımı.",
+        "detailedDescription": "Kompozit dolgu uygulamaları ile çürümüş doku temizlendikten sonra dişin doğal formu, rengi ve çiğneme fonksiyonu yeniden kazandırılır.",
+        "processSteps": [
+          "Çürük dokunun tespiti ve temizlenmesi",
+          "Diş rengine uygun kompozit materyal seçimi",
+          "Katmanlı uygulama ve ışıkla sertleştirme",
+          "Yükseklik kontrolü ve polisaj (parlatma)"
+        ],
+        "consultationNote": "Erken tespit edilen çürüklerde küçük dolgularla diş dokusunun büyük bölümü korunabilmektedir."
+      },
+      "dis-cekimi": {
+        "name": "Diş Çekimi",
+        "shortDescription": "Kurtarılması mümkün olmayan, gömülü veya ortodontik planlama gereği çekilmesi gereken dişlerin cerrahi işlemi.",
+        "detailedDescription": "Dişin ağız içinde sağlıklı biçimde korunamadığı durumlarda veya gömülü 20 yaş dişlerinde, çevre dokulara özen gösterilerek standart veya cerrahi çekim işlemleri uygulanır.",
+        "processSteps": [
+          "Klinik ve radyografik kök pozisyonu değerlendirmesi",
+          "Lokal anestezi uygulanması",
+          "Dişin çevre dokulara özenle çıkarılması",
+          "Pıhtı korunması ve iyileşme dönemi bakım talimatları"
+        ],
+        "consultationNote": "Çekim sonrası iyileşme süreci için hekiminizin paylaştığı bakım talimatlarına uyulması önemlidir."
+      }
+    }
+  },
+  "why": {
+    "kicker": "Neden Beyazdent?",
+    "title": "Sağlıklı Gülüşler İçin Özenli Bir Yaklaşım",
+    "subtitle": "Gaziantep Şahinbey Binevler’deki polikliniğimizde, her hastamızı aynı titizlikle dinliyor; şeffaf bilgilendirme ve düzenli klinik standartlarıyla yanınızda yer alıyoruz.",
+    "stats": {
+      "treatmentsCount": "10",
+      "treatmentsLabel": "Tedavi Alanı",
+      "doctorsCount": "2",
+      "doctorsLabel": "Diş Hekimi",
+      "locationTitle": "Şahinbey",
+      "locationLabel": "Binevler Konumu"
+    },
+    "items": [
+      {
+        "title": "Hasta Odaklı Yaklaşım",
+        "description": "İlk karşılamadan tedavi sonrası takibe kadar her aşamada hastalarımızı dinliyor, beklenti ve hassasiyetlerini gözeterek ilerliyoruz."
+      },
+      {
+        "title": "Modern Diş Hekimliği Uygulamaları",
+        "description": "Güncel diş hekimliği yaklaşımları ve özenle düzenlenen klinik ortamımız ile hem koruyucu hem estetik tedaviler sunuyoruz."
+      },
+      {
+        "title": "Kişiye Özel Tedavi Planlaması",
+        "description": "Her hastanın ağız yapısı ve ihtiyacı farklıdır. Muayene bulgularına göre şeffaf, anlaşılır ve size özel seçenekler paylaşıyoruz."
+      },
+      {
+        "title": "Hijyen ve Özen",
+        "description": "Kliniğimizde tüm tedavi odaları, bekleme alanları ve sterilizasyon süreçleri düzenli hijyen standartlarına uygun şekilde yürütülür."
+      }
+    ]
+  },
+  "gallery": {
+    "kicker": "Klinik Galerisi",
+    "title": "Beyazdent'ten Kareler",
+    "tabsAriaLabel": "Galeri kategorileri",
+    "categories": {
+      "all": "Tümü",
+      "interior": "Klinik İç Mekânı",
+      "rooms": "Tedavi Odaları",
+      "waiting": "Bekleme Alanı",
+      "equipment": "Teknolojik Ekipmanlar",
+      "atmosphere": "Klinik Atmosferi"
+    },
+    "closeLightbox": "Görseli kapat",
+    "prevPhoto": "Önceki fotoğraf",
+    "nextPhoto": "Sonraki fotoğraf",
+    "items": {
+      "gal-1": {
+        "title": "Beyazdent Poliklinik Dış Cephesi",
+        "caption": "Binevler, Şahinbey konumundaki modern ve kolay erişilebilir poliklinik binamız."
+      },
+      "gal-2": {
+        "title": "Karşılama ve Danışma Alanı",
+        "caption": "Giriş katında hastalarımızı karşılayan modern danışma bankosu ve klinik yönlendirme alanı."
+      },
+      "gal-3": {
+        "title": "Doğal Işık Alan Giriş Holü",
+        "caption": "Dikey yeşil duvarlar, ahşap detaylar ve ferah mimarisiyle klinik giriş holümüz."
+      },
+      "gal-4": {
+        "title": "Modern Tedavi Ünitesi ve Oda Düzeni",
+        "caption": "Gün ışığı alan geniş pencereli, dijital ekran ve modern diş ünitiyle donatılmış tedavi odamız."
+      },
+      "gal-5": {
+        "title": "Çocuk Diş Hekimliği Odası",
+        "caption": "Çocuk hastalarımızın kendilerini rahat hissetmesi için özenle tasarlanmış tedavi odamız."
+      }
+    }
+  },
+  "reviews": {
+    "kicker": "Google İşletme Profili",
+    "title": "Hasta Görüşleri ve Güncel Google Profilimiz",
+    "description": "Polikliniğimize dair güncel değerlendirmeleri ve hasta deneyimlerini doğrudan resmi Google İşletme Profilimiz üzerinden şeffaf biçimde inceleyebilirsiniz. Bu bölüm, ileride resmi Google Places API entegrasyonu veya hasta onayı alınmış yorumların yayınlanması için hazır altyapıya sahiptir.",
+    "ctaBtn": "Google Profilinde Yorumları Gör"
+  },
+  "appointment": {
+    "kicker": "Online Randevu Talebi",
+    "title": "Sağlıklı Gülüşünüz İçin İlk Adımı Atın",
+    "descriptionPrefix": "Formu doldurduğunuzda randevu talebiniz doğrudan",
+    "descriptionSuffix": "WhatsApp hattına iletilmek üzere hazırlanır.",
+    "confirmTitle": "Klinik Teyidi ile Kesinleşir",
+    "confirmText": "Gönderdiğiniz form ön randevu talebi niteliğindedir. Kesin randevu gün ve saatiniz ekibimiz tarafından onaylandıktan sonra netleşecektir.",
+    "directPhoneTitle": "Doğrudan Telefon ile Bilgi",
+    "directPhonePrefix": "Dilerseniz",
+    "directPhoneSuffix": "numaralı hattımızdan bize doğrudan ulaşabilirsiniz.",
+    "success": {
+      "title": "Randevu Talebi Mesajınız Hazırlandı",
+      "description": "Bilgileriniz WhatsApp mesajına aktarıldı. WhatsApp penceresi otomatik olarak açılmadıysa aşağıdaki butona tıklayarak talebinizi kliniğimize gönderebilirsiniz.",
+      "nameLabel": "Ad Soyad:",
+      "treatmentLabel": "Tedavi:",
+      "dateTimeLabel": "Tercih Edilen Tarih / Saat:",
+      "notice": "Bu talep henüz kesinleşmiş bir randevu değildir. Randevunuz, kliniğimizin uygunluk durumuna göre WhatsApp veya telefon üzerinden teyit edildiğinde kesinleşecektir.",
+      "sendWhatsappBtn": "WhatsApp Üzerinden Talebi Gönder",
+      "editFormBtn": "Formu Düzenle"
+    },
+    "form": {
+      "fullNameLabel": "Ad Soyad",
+      "fullNamePlaceholder": "Örn: Ahmet Yılmaz",
+      "phoneLabel": "Telefon Numarası",
+      "phonePlaceholder": "05XX XXX XX XX",
+      "treatmentLabel": "İlgilenilen Tedavi",
+      "generalCheckup": "Genel Muayene",
+      "dateLabel": "Tercih Edilen Tarih",
+      "timeLabel": "Tercih Edilen Saat",
+      "messageLabel": "Mesajınız",
+      "messagePlaceholder": "Şikayetiniz veya iletmek istediğiniz kısa not...",
+      "kvkkPrefix": "Kişisel verilerinizin işlenmesine ilişkin detaylı bilgiye",
+      "kvkkLink": "KVKK Aydınlatma Metni",
+      "kvkkSuffix": "üzerinden ulaşabilirsiniz.",
+      "consentText": "Kişisel verilerimin randevu talebimin değerlendirilmesi ve tarafıma geri dönüş sağlanması amacıyla işlenmesine açık rıza veriyorum.",
+      "submitBtn": "Randevu Talebi Oluştur",
+      "footerNote": "Not: Talebiniz kliniğimiz tarafından teyit edildikten sonra kesinleşir."
+    },
+    "timeSlots": [
+      "09:00 - 10:30",
+      "10:30 - 12:00",
+      "13:00 - 14:30",
+      "14:30 - 16:00",
+      "16:00 - 17:30",
+      "17:30 - 19:00",
+      "Akşam Saatleri (Bilgi Almak İstiyorum)"
+    ],
+    "errors": {
+      "nameRequired": "Lütfen adınızı ve soyadınızı eksiksiz giriniz.",
+      "phoneRequired": "Lütfen size ulaşabileceğimiz geçerli bir telefon numarası giriniz.",
+      "dateRequired": "Lütfen tercih ettiğiniz randevu tarihini seçiniz.",
+      "consentRequired": "Randevu talebinizi iletebilmek için KVKK kapsamında açık rıza onayını işaretlemeniz gerekmektedir."
+    },
+    "whatsappTemplate": {
+      "greeting": "Merhaba, Beyazdent Ağız ve Diş Sağlığı Polikliniği'nden randevu talep etmek istiyorum.",
+      "fullName": "Ad Soyad",
+      "phone": "Telefon",
+      "treatment": "İlgilendiğim Tedavi",
+      "date": "Tercih Ettiğim Tarih",
+      "time": "Tercih Ettiğim Saat",
+      "message": "Mesaj",
+      "notSpecified": "Belirtilmedi"
+    }
+  },
+  "contact": {
+    "kicker": "İletişim ve Konum",
+    "title": "Bize Ulaşın",
+    "subtitle": "Gaziantep Şahinbey Binevler’deki polikliniğimize ulaşım, telefon ve WhatsApp iletişim kanallarımız üzerinden bize kolayca ulaşabilirsiniz.",
+    "clinicLabel": "Poliklinik",
+    "addressLabel": "Adres (Yol Tarifi İçin Tıklayın)",
+    "phoneLabel": "Telefon",
+    "whatsappLabel": "WhatsApp",
+    "hoursLabel": "Çalışma Saatleri",
+    "hours": [
+      { "label": "Hafta İçi", "value": "Kliniğimizle teyit ediniz (Düzenlenebilir alan)" },
+      { "label": "Cumartesi", "value": "Kliniğimizle teyit ediniz (Düzenlenebilir alan)" },
+      { "label": "Pazar", "value": "Kliniğimizle teyit ediniz (Düzenlenebilir alan)" }
+    ],
+    "emailLabel": "E-posta",
+    "emailPlaceholder": "Klinik e-posta alanı (Düzenlenebilir)",
+    "socialLabel": "Sosyal Medya",
+    "socialPlaceholder": "Instagram / Sosyal hesap (Düzenlenebilir)",
+    "directionsBtn": "Google Maps'te Yol Tarifi Al",
+    "whatsappBtn": "WhatsApp",
+    "mapTitle": "Beyazdent Ağız ve Diş Sağlığı Polikliniği Konum Haritası",
+    "openInMaps": "Haritada Aç"
+  },
+  "footer": {
+    "description": "Gaziantep'te sağlıklı gülüşler için hasta odaklı diş hekimliği hizmetleri.",
+    "quickLinksTitle": "Hızlı Bağlantılar",
+    "contactTitle": "İletişim",
+    "linksTitle": "Bağlantılar",
+    "googleMaps": "Google Maps Konumu",
+    "instagramPlaceholder": "Instagram (Düzenlenebilir)",
+    "copyright": "Tüm hakları saklıdır.",
+    "legal": {
+      "kvkk": "KVKK Aydınlatma Metni",
+      "privacy": "Gizlilik Politikası",
+      "cookies": "Çerez Politikası"
+    }
+  },
+  "legal": {
+    "closeAria": "Kapat",
+    "confirmBtn": "Anladım",
+    "kvkk": {
+      "title": "KVKK Aydınlatma Metni",
+      "subtitle": "6698 Sayılı Kişisel Verilerin Korunması Kanunu Kapsamında Bilgilendirme (Taslak Metin)",
+      "paragraphs": [
+        "Veri Sorumlusu sıfatıyla Beyazdent Ağız ve Diş Sağlığı Polikliniği (\"Poliklinik\") tarafından, web sitemizde yer alan randevu talep formu veya iletişim kanalları aracılığıyla paylaştığınız ad-soyad, telefon numarası, ilgilenilen tedavi bilgisi ve talep mesajı verileri; yalnızca randevu talebinizin değerlendirilmesi, sizinle iletişime geçilmesi ve sağlık hizmeti planlaması süreçlerinin yürütülmesi amaçlarıyla işlenmektedir.",
+        "Söz konusu kişisel veriler, KVKK’nın 5. ve 6. maddelerinde belirtilen hukuki sebeplere ve açık rızanıza dayanılarak işlenmekte olup; yetkili kamu kurum ve kuruluşları dışında üçüncü kişilerle izniniz olmaksızın paylaşılmamaktadır.",
+        "KVKK’nın 11. maddesi uyarınca kişisel verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini veya silinmesini isteme haklarına sahipsiniz. Bu metin, kliniğimizin hukuki danışmanlığı tarafından onaylanan nihai metinle güncellenebilir."
+      ]
+    },
+    "privacy": {
+      "title": "Gizlilik Politikası",
+      "subtitle": "Hasta ve Ziyaretçi Gizliliği Bilgilendirmesi (Taslak Metin)",
+      "paragraphs": [
+        "Beyazdent Ağız ve Diş Sağlığı Polikliniği, web sitesi ziyaretçilerinin ve hastalarının gizliliğine önem verir. Web sitemiz üzerinden doldurulan randevu talep bilgileri doğrudan WhatsApp iletişim hattına yönlendirilmek üzere oluşturulur.",
+        "İletişim bilgileriniz yalnızca talebinize yanıt vermek ve randevu organizasyonunu sağlamak amacıyla kullanılır.",
+        "Bu gizlilik politikası metni, kliniğin iç prosedürleri ve hukuki gereklilikler doğrultusunda güncellenebilecek şekilde yapılandırılmıştır."
+      ]
+    },
+    "cookies": {
+      "title": "Çerez Politikası",
+      "subtitle": "Web Sitesi Çerez Kullanım Bilgilendirmesi (Taslak Metin)",
+      "paragraphs": [
+        "Web sitemizde temel sayfa işlevselliğinin ve kullanıcı deneyiminin sorunsuz çalışabilmesi için yalnızca zorunlu teknik oturum/tercih mekanizmaları kullanılmaktadır.",
+        "Üçüncü taraf harita veya video oynatıcı bileşenleri görüntülendiğinde ilgili sağlayıcıların kendi çerez politikaları geçerli olabilir.",
+        "Tarayıcı ayarlarınız üzerinden çerez tercihlerinizi dilediğiniz zaman yönetebilirsiniz. Hukuki olarak doğrulanmış nihai çerez metni bu alana yerleştirilebilir."
+      ]
+    }
+  },
+  "floatingWhatsapp": {
+    "label": "WhatsApp",
+    "ariaLabel": "WhatsApp ile Beyazdent polikliniğine ulaşın"
+  }
+}

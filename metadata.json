@@ -1,0 +1,6 @@
+{
+  "name": "Beyazdent Ağız ve Diş Sağlığı Polikliniği | Gaziantep",
+  "description": "Beyazdent Ağız ve Diş Sağlığı Polikliniği, Gaziantep Şahinbey'de diş hekimliği hizmetleri sunmaktadır. Randevu ve iletişim için bize ulaşın.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

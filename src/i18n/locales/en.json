@@ -1,0 +1,466 @@
+{
+  "seo": {
+    "title": "Beyazdent Ağız ve Diş Sağlığı Polikliniği | Gaziantep Dental Clinic",
+    "description": "Beyazdent Ağız ve Diş Sağlığı Polikliniği provides patient-centered dental care in Şahinbey, Gaziantep. Book an appointment or contact us today.",
+    "ogTitle": "Beyazdent Ağız ve Diş Sağlığı Polikliniği | Gaziantep Dental Clinic",
+    "ogDescription": "Modern dental care and personalized treatment planning in Binevler, Şahinbey, Gaziantep."
+  },
+  "brand": {
+    "logoAria": "Beyazdent Ağız ve Diş Sağlığı Polikliniği Home",
+    "subtitle": "DENTAL HEALTH POLYCLINIC"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "doctors": "Our Dentists",
+    "treatments": "Treatments",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "bookCta": "Book Now",
+    "bookCtaMobile": "Book an Appointment",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "ariaLabel": "Main Navigation",
+    "mobileAriaLabel": "Mobile Menu",
+    "languageLabel": "Language"
+  },
+  "hero": {
+    "imageAlt": "Exterior view of Beyazdent Ağız ve Diş Sağlığı Polikliniği in Şahinbey, Gaziantep",
+    "kicker": "Gaziantep · Beyazdent Ağız ve Diş Sağlığı Polikliniği",
+    "headline": "Your Confident Smile Begins at Beyazdent.",
+    "description": "Combining modern dental practices with a patient-focused approach to care for your lasting oral health.",
+    "bookBtn": "Book an Appointment",
+    "whatsappBtn": "Contact via WhatsApp",
+    "addressLabel": "Clinic Address",
+    "addressShort": "Binevler, Şahinbey / Gaziantep",
+    "phoneLabel": "Phone",
+    "doctorsLabel": "Dental Team"
+  },
+  "videos": {
+    "kicker": "Clinic Video Tour",
+    "title": "Discover the Beyazdent Atmosphere",
+    "subtitle": "Take a closer look at our welcoming clinic space, sunlit treatment rooms, and patient care environment in Şahinbey.",
+    "closeModal": "Close video window",
+    "previewBadge": "Clinic Tour Preview",
+    "previewText": "Once the clinic presentation video is linked, it will play directly here. You can contact our team or submit an appointment request using the links below.",
+    "bookBtn": "Book an Appointment",
+    "askWhatsappBtn": "Ask via WhatsApp",
+    "items": {
+      "video-1": {
+        "title": "Get to Know Beyazdent",
+        "subtitle": "Our clinic entrance, reception desk, and welcoming patient arrival area.",
+        "durationLabel": "Clinic Overview"
+      },
+      "video-2": {
+        "title": "Inside Our Clinic",
+        "subtitle": "Spacious waiting areas and modern interior design in Binevler, Şahinbey.",
+        "durationLabel": "Interior Tour"
+      },
+      "video-3": {
+        "title": "Journey to Healthy Smiles",
+        "subtitle": "Bright, naturally lit treatment suites and attentive clinical care.",
+        "durationLabel": "Treatment Suites"
+      }
+    }
+  },
+  "about": {
+    "imageAlt": "Interior entrance lobby of Beyazdent Ağız ve Diş Sağlığı Polikliniği",
+    "locationTag": "Binevler · Şahinbey / Gaziantep",
+    "imageCaption": "Spacious and Natural Clinical Environment",
+    "kicker": "Who We Are",
+    "title": "Your Smile Matters to Us",
+    "description": "At Beyazdent Ağız ve Diş Sağlığı Polikliniği, we prioritize every patient's needs through attentive, individualized dental care. We combine modern clinical practices with genuine patient satisfaction to support healthy, confident smiles.",
+    "pillars": [
+      {
+        "title": "Personalized Care",
+        "description": "We evaluate each patient's oral and dental structure thoroughly and recommend treatment options tailored to individual needs."
+      },
+      {
+        "title": "Patient-Centered Service",
+        "description": "We maintain clear, transparent communication at every stage of your visit so you feel comfortable and informed."
+      },
+      {
+        "title": "Attentive Treatment Process",
+        "description": "We bring together contemporary dental procedures, careful clinical discipline, and consistent hygiene standards."
+      }
+    ]
+  },
+  "doctors": {
+    "kicker": "Medical Team",
+    "title": "Our Dentists",
+    "subtitle": "Every treatment plan at our clinic is guided by individual clinical examination with our dental team.",
+    "portraitLabel": "Doctor Portrait Slot",
+    "eduLabel": "Education",
+    "specLabel": "Areas of Focus",
+    "expLabel": "Clinical Experience",
+    "bookBtn": "Request a Consultation",
+    "items": {
+      "dt-huseyin-beyazkaya": {
+        "title": "Dentist",
+        "education": "Academic credentials will be updated by the clinic.",
+        "specialties": "Clinical focus areas will be updated by the clinic.",
+        "experience": "Professional background will be updated by the clinic.",
+        "bio": "As a founding dentist at Beyazdent Ağız ve Diş Sağlığı Polikliniği, Dt. Hüseyin Beyazkaya focuses extensively on dental implantology, fixed prosthetics, and comprehensive oral rehabilitation. Evaluating each patient's oral structure holistically, he aims to deliver durable, functional, and natural-looking outcomes while providing a calm and transparent clinical experience."
+      },
+      "dt-emre-turan": {
+        "title": "Dentist",
+        "education": "Academic credentials will be updated by the clinic.",
+        "specialties": "Clinical focus areas will be updated by the clinic.",
+        "experience": "Professional background will be updated by the clinic.",
+        "bio": "Practicing at Beyazdent Ağız ve Diş Sağlığı Polikliniği, Dt. Emre Turan focuses on smile design, zirconium restorations, aesthetic composite fillings, and root canal therapy. Guided by a conservative approach that prioritizes preserving natural tooth structure, he listens closely to patient expectations and brings calm, meticulous care—especially for anxious patients."
+      }
+    }
+  },
+  "treatments": {
+    "kicker": "Treatments",
+    "title": "Tailored Dental Care Solutions",
+    "tabsAriaLabel": "Treatment categories",
+    "categories": {
+      "all": "All",
+      "aesthetic": "Aesthetic & Prosthetic",
+      "surgical": "Surgical & Implants",
+      "preventive": "Preventive & General"
+    },
+    "detailsLink": "View Details",
+    "modal": {
+      "closeAria": "Close treatment details",
+      "aboutTitle": "About This Treatment",
+      "stepsTitle": "General Treatment Stages",
+      "closeBtn": "Close",
+      "bookThisBtn": "Request Appointment for This Treatment"
+    },
+    "items": {
+      "implant-tedavisi": {
+        "name": "Dental Implants",
+        "shortDescription": "Titanium root replacements placed in the jawbone to support the function and appearance of missing teeth.",
+        "detailedDescription": "Dental implant treatment replaces missing tooth roots with biocompatible titanium fixtures designed to support custom crowns or prosthetics. Bone density and overall oral health are evaluated prior to planning.",
+        "processSteps": [
+          "Clinical examination and radiographic assessment",
+          "Personalized surgical and prosthetic planning",
+          "Implant placement and monitored healing period",
+          "Placement of final prosthetic crown or restoration"
+        ],
+        "consultationNote": "Implant suitability depends on jawbone volume, gum health, and overall medical history evaluated during consultation."
+      },
+      "zirkonyum-kaplama": {
+        "name": "Zirconium Crowns",
+        "shortDescription": "Metal-free, biocompatible fixed restorations offering natural light translucency and gingival harmony.",
+        "detailedDescription": "Zirconium-supported porcelain crowns provide durable functional and aesthetic restoration without dark metal margins along the gumline.",
+        "processSteps": [
+          "Clinical tooth assessment and shade matching",
+          "Precision impressions and laboratory fabrication",
+          "Try-in fitting for bite and aesthetic verification",
+          "Final bonding and home care guidance"
+        ],
+        "consultationNote": "Material selection is determined after evaluating tooth structure and occlusal alignment."
+      },
+      "dis-beyazlatma": {
+        "name": "Teeth Whitening",
+        "shortDescription": "Dentist-supervised aesthetic procedures aimed at brightening surface and intrinsic tooth discoloration.",
+        "detailedDescription": "In-office or supervised whitening treatments are designed to safely lighten tooth shade following an enamel check and professional cleaning when needed.",
+        "processSteps": [
+          "Shade evaluation and gum health check",
+          "Surface cleaning prior to treatment if indicated",
+          "Supervised whitening application with protective barriers",
+          "Post-treatment dietary and oral care advice"
+        ],
+        "consultationNote": "Achievable shade improvement varies depending on individual enamel characteristics and staining type."
+      },
+      "gulus-tasarimi": {
+        "name": "Smile Design",
+        "shortDescription": "Comprehensive aesthetic planning aligned with facial proportions, tooth shape, and gum symmetry.",
+        "detailedDescription": "Smile design brings together one or more restorative, orthodontic, or aesthetic procedures thoughtfully coordinated to match facial features and personal goals.",
+        "processSteps": [
+          "Clinical photography and facial-dental analysis",
+          "Planning tooth alignment and gingival harmony",
+          "Phased aesthetic or prosthetic care",
+          "Final review and follow-up adjustments"
+        ],
+        "consultationNote": "Every plan is individually tailored based on current oral health and realistic clinical options."
+      },
+      "ortodonti": {
+        "name": "Orthodontics",
+        "shortDescription": "Braces or clear aligner treatments to address tooth crowding and bite alignment.",
+        "detailedDescription": "Orthodontic care gently guides teeth into balanced alignment to support both comfortable chewing function and balanced aesthetics.",
+        "processSteps": [
+          "Clinical and radiographic orthodontic assessment",
+          "Evaluating fixed braces or clear aligner options",
+          "Periodic adjustment and progress appointments",
+          "Post-treatment retention phase"
+        ],
+        "consultationNote": "Treatment duration varies according to age, alignment complexity, and chosen appliance."
+      },
+      "kanal-tedavisi": {
+        "name": "Root Canal Therapy",
+        "shortDescription": "Endodontic care to clean affected pulp tissue and preserve natural teeth compromised by deep decay or trauma.",
+        "detailedDescription": "Root canal therapy removes inflamed or infected tissue from inside the tooth, disinfects and shapes the canals, and seals them to help preserve the natural tooth.",
+        "processSteps": [
+          "Diagnostic X-ray evaluation of root canals",
+          "Canal cleaning under local anesthesia",
+          "Biocompatible sealing of root canals",
+          "Restoring the tooth structure with a filling or crown"
+        ],
+        "consultationNote": "The number of visits depends on root anatomy and the tooth's clinical condition."
+      },
+      "dis-eti-tedavileri": {
+        "name": "Periodontal (Gum) Care",
+        "shortDescription": "Tartar removal and periodontal care focused on preventing and managing gum inflammation.",
+        "detailedDescription": "Healthy gums form the foundation for natural teeth and dental restorations. Scaling, root surface care, and regular checkups help support gingival health.",
+        "processSteps": [
+          "Periodontal pocket and plaque assessment",
+          "Ultrasonic scaling and tartar removal",
+          "Root surface smoothing where clinically indicated",
+          "Personalized oral hygiene guidance and recall visits"
+        ],
+        "consultationNote": "Routine dental checkups help detect early signs of gum sensitivity before progression."
+      },
+      "cocuk-dis-hekimligi": {
+        "name": "Pediatric Dentistry",
+        "shortDescription": "Gentle dental care for primary and permanent teeth in our dedicated child-friendly treatment room.",
+        "detailedDescription": "Our clinic features a welcoming treatment room designed specifically for children, offering preventive fluoride/sealant applications and age-appropriate restorative care.",
+        "processSteps": [
+          "Gentle introductory visit to build familiarity",
+          "Monitoring primary and permanent tooth development",
+          "Preventive applications or restorative care as needed",
+          "Brushing habits guidance for children and parents"
+        ],
+        "consultationNote": "Early dental visits help children build positive, relaxed associations with routine oral care."
+      },
+      "dis-dolgusu": {
+        "name": "Dental Fillings",
+        "shortDescription": "Tooth-colored composite restorations to repair cavities or minor fractures while preserving natural tooth form.",
+        "detailedDescription": "Composite fillings restore teeth affected by decay or wear by removing damaged structure and rebuilding the tooth in matching natural shades.",
+        "processSteps": [
+          "Detection and gentle removal of decayed tissue",
+          "Shade-matched composite resin selection",
+          "Layered placement and light curing",
+          "Bite adjustment and final polishing"
+        ],
+        "consultationNote": "Early cavity detection allows conservative restorations that preserve more healthy tooth structure."
+      },
+      "dis-cekimi": {
+        "name": "Tooth Extraction",
+        "shortDescription": "Careful standard or surgical removal of non-restorable, impacted, or orthodontically indicated teeth.",
+        "detailedDescription": "When a tooth cannot be preserved or wisdom teeth require removal, extractions are performed carefully with attention to surrounding tissues and recovery guidance.",
+        "processSteps": [
+          "Clinical and radiographic root position review",
+          "Local anesthesia administration",
+          "Careful tooth removal",
+          "Post-extraction clot protection and care instructions"
+        ],
+        "consultationNote": "Following your dentist's aftercare instructions is essential for smooth healing."
+      }
+    }
+  },
+  "why": {
+    "kicker": "Why Beyazdent?",
+    "title": "A Thoughtful Approach to Healthy Smiles",
+    "subtitle": "At our clinic in Binevler, Şahinbey, Gaziantep, we listen attentively to every patient and guide your care with transparent communication and consistent clinical standards.",
+    "stats": {
+      "treatmentsCount": "10",
+      "treatmentsLabel": "Treatment Areas",
+      "doctorsCount": "2",
+      "doctorsLabel": "Dentists",
+      "locationTitle": "Şahinbey",
+      "locationLabel": "Binevler, Gaziantep"
+    },
+    "items": [
+      {
+        "title": "Patient-Centered Care",
+        "description": "From initial welcome to follow-up visits, we listen closely to your concerns, expectations, and comfort needs."
+      },
+      {
+        "title": "Modern Dental Practices",
+        "description": "Our thoughtfully arranged clinical setting supports both preventive care and aesthetic restorative dentistry."
+      },
+      {
+        "title": "Personalized Treatment Planning",
+        "description": "Every patient's oral health is unique. We share clear, understandable options based on your clinical exam."
+      },
+      {
+        "title": "Hygiene & Clinical Care",
+        "description": "All treatment rooms, waiting lounges, and sterilization workflows follow structured daily hygiene protocols."
+      }
+    ]
+  },
+  "gallery": {
+    "kicker": "Clinic Gallery",
+    "title": "Inside Beyazdent",
+    "tabsAriaLabel": "Gallery categories",
+    "categories": {
+      "all": "All",
+      "interior": "Clinic Interior",
+      "rooms": "Treatment Rooms",
+      "waiting": "Waiting Area",
+      "equipment": "Clinical Equipment",
+      "atmosphere": "Clinic Atmosphere"
+    },
+    "closeLightbox": "Close image",
+    "prevPhoto": "Previous photo",
+    "nextPhoto": "Next photo",
+    "items": {
+      "gal-1": {
+        "title": "Beyazdent Polyclinic Exterior",
+        "caption": "Our modern, accessible clinic building located in Binevler, Şahinbey, Gaziantep."
+      },
+      "gal-2": {
+        "title": "Reception & Welcome Desk",
+        "caption": "Our ground-floor reception counter and clear clinical directory welcoming every visitor."
+      },
+      "gal-3": {
+        "title": "Sunlit Clinic Entrance Lobby",
+        "caption": "Vertical greenery, warm wood accents, and bright architectural lines in our entrance hall."
+      },
+      "gal-4": {
+        "title": "Modern Dental Unit & Treatment Room",
+        "caption": "Daylight-filled treatment suite equipped with a modern dental unit and patient monitor."
+      },
+      "gal-5": {
+        "title": "Pediatric Dentistry Suite",
+        "caption": "A dedicated, cheerful treatment room thoughtfully designed to help young patients feel at ease."
+      }
+    }
+  },
+  "reviews": {
+    "kicker": "Google Business Profile",
+    "title": "Patient Feedback & Official Google Profile",
+    "description": "You can view verified visitor feedback and updates directly on our official Google Business Profile. This section is structured to support future official Google Places API integration or consented patient reviews.",
+    "ctaBtn": "View Reviews on Google"
+  },
+  "appointment": {
+    "kicker": "Appointment Request",
+    "title": "Take the First Step Toward a Healthy Smile",
+    "descriptionPrefix": "When you submit this form, your request is formatted directly for the official",
+    "descriptionSuffix": "WhatsApp line.",
+    "confirmTitle": "Confirmed by Our Clinic Team",
+    "confirmText": "Submitting this form creates a preliminary request. Your final appointment date and time are confirmed after our team reviews availability.",
+    "directPhoneTitle": "Prefer Calling Directly?",
+    "directPhonePrefix": "You can also reach us directly by calling",
+    "directPhoneSuffix": ".",
+    "success": {
+      "title": "Your Appointment Message Is Ready",
+      "description": "Your details have been formatted into a WhatsApp message. If WhatsApp did not open automatically, click the button below to send your request.",
+      "nameLabel": "Full Name:",
+      "treatmentLabel": "Treatment:",
+      "dateTimeLabel": "Preferred Date / Time:",
+      "notice": "This request is not yet a confirmed booking. Our clinic team will confirm your exact appointment slot via WhatsApp or phone.",
+      "sendWhatsappBtn": "Send Request via WhatsApp",
+      "editFormBtn": "Edit Details"
+    },
+    "form": {
+      "fullNameLabel": "Full Name",
+      "fullNamePlaceholder": "e.g., John Smith",
+      "phoneLabel": "Phone Number",
+      "phonePlaceholder": "+90 5XX XXX XX XX",
+      "treatmentLabel": "Requested Treatment",
+      "generalCheckup": "General Checkup",
+      "dateLabel": "Preferred Date",
+      "timeLabel": "Preferred Time",
+      "messageLabel": "Your Message",
+      "messagePlaceholder": "Briefly describe your dental concern or any notes...",
+      "kvkkPrefix": "For information on how your personal data is processed, please review our",
+      "kvkkLink": "Data Protection Notice (KVKK)",
+      "kvkkSuffix": ".",
+      "consentText": "I consent to the processing of my personal contact information for evaluating my appointment request and contacting me.",
+      "submitBtn": "Submit Appointment Request",
+      "footerNote": "Note: Your appointment becomes final only after confirmation by our clinic."
+    },
+    "timeSlots": [
+      "09:00 - 10:30",
+      "10:30 - 12:00",
+      "13:00 - 14:30",
+      "14:30 - 16:00",
+      "16:00 - 17:30",
+      "17:30 - 19:00",
+      "Evening Hours (Request Info)"
+    ],
+    "errors": {
+      "nameRequired": "Please enter your full name.",
+      "phoneRequired": "Please enter a valid phone number so we can reach you.",
+      "dateRequired": "Please select your preferred appointment date.",
+      "consentRequired": "Please accept the data processing consent checkbox before submitting."
+    },
+    "whatsappTemplate": {
+      "greeting": "Hello, I would like to request an appointment at Beyazdent Dental Clinic.",
+      "fullName": "Full Name",
+      "phone": "Phone Number",
+      "treatment": "Requested Treatment",
+      "date": "Preferred Date",
+      "time": "Preferred Time",
+      "message": "Message",
+      "notSpecified": "Not specified"
+    }
+  },
+  "contact": {
+    "kicker": "Contact & Location",
+    "title": "Contact Us",
+    "subtitle": "Reach our clinic in Binevler, Şahinbey, Gaziantep via phone, WhatsApp, or interactive Google Maps directions.",
+    "clinicLabel": "Polyclinic",
+    "addressLabel": "Address (Click for Directions)",
+    "phoneLabel": "Phone",
+    "whatsappLabel": "WhatsApp",
+    "hoursLabel": "Opening Hours",
+    "hours": [
+      { "label": "Weekdays", "value": "Please confirm with clinic (Editable field)" },
+      { "label": "Saturday", "value": "Please confirm with clinic (Editable field)" },
+      { "label": "Sunday", "value": "Please confirm with clinic (Editable field)" }
+    ],
+    "emailLabel": "Email",
+    "emailPlaceholder": "Clinic email (Editable field)",
+    "socialLabel": "Social Media",
+    "socialPlaceholder": "Instagram / Social handle (Editable field)",
+    "directionsBtn": "Get Directions on Google Maps",
+    "whatsappBtn": "WhatsApp",
+    "mapTitle": "Beyazdent Ağız ve Diş Sağlığı Polikliniği Location Map",
+    "openInMaps": "Open in Maps"
+  },
+  "footer": {
+    "description": "Patient-focused dental care in Gaziantep dedicated to healthy, confident smiles.",
+    "quickLinksTitle": "Quick Links",
+    "contactTitle": "Contact",
+    "linksTitle": "Links",
+    "googleMaps": "Google Maps Location",
+    "instagramPlaceholder": "Instagram (Editable)",
+    "copyright": "All rights reserved.",
+    "legal": {
+      "kvkk": "Data Protection Notice (KVKK)",
+      "privacy": "Privacy Policy",
+      "cookies": "Cookie Policy"
+    }
+  },
+  "legal": {
+    "closeAria": "Close",
+    "confirmBtn": "Close",
+    "kvkk": {
+      "title": "Data Protection Notice (KVKK)",
+      "subtitle": "Personal Data Processing Information under Law No. 6698 (Draft Template)",
+      "paragraphs": [
+        "As the Data Controller, Beyazdent Ağız ve Diş Sağlığı Polikliniği processes your full name, phone number, selected treatment, and optional notes submitted through the appointment request form solely to evaluate your booking inquiry, contact you, and coordinate healthcare scheduling.",
+        "Your personal data is processed based on explicit consent and relevant legal grounds under Turkish Personal Data Protection Law No. 6698 and is not shared with unauthorized third parties.",
+        "You have the right to inquire about, request correction of, or request deletion of your personal data under Article 11 of Law No. 6698. This template can be finalized with clinic legal counsel."
+      ]
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "subtitle": "Patient and Visitor Privacy Information (Draft Template)",
+      "paragraphs": [
+        "Beyazdent Ağız ve Diş Sağlığı Polikliniği respects visitor and patient privacy. Details entered into the appointment request form are formatted locally in your browser to launch a WhatsApp inquiry directly to the clinic.",
+        "Contact details are used exclusively to respond to your inquiry and coordinate clinic appointments.",
+        "This policy template is structured to be updated with legally verified clinic documentation."
+      ]
+    },
+    "cookies": {
+      "title": "Cookie Policy",
+      "subtitle": "Website Cookie & Storage Information (Draft Template)",
+      "paragraphs": [
+        "This website uses essential browser storage strictly to remember your selected display language preference and ensure smooth page functionality.",
+        "When embedded third-party maps or video players are viewed, their respective providers' cookie policies may apply.",
+        "You may manage or clear browser storage preferences at any time via your browser settings."
+      ]
+    }
+  },
+  "floatingWhatsapp": {
+    "label": "WhatsApp",
+    "ariaLabel": "Contact Beyazdent via WhatsApp"
+  }
+}

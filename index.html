@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="tr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (function () {
+        try {
+          var target = window;
+          var desc = Object.getOwnPropertyDescriptor(target, 'fetch');
+          var proto = Object.getPrototypeOf(target);
+          var protoDesc = !desc && proto ? Object.getOwnPropertyDescriptor(proto, 'fetch') : null;
+          var activeDesc = desc || protoDesc;
+          if (activeDesc && activeDesc.get && !activeDesc.set && (!desc || desc.configurable)) {
+            var getter = desc ? activeDesc.get : activeDesc.get.bind(target);
+            Object.defineProperty(target, 'fetch', {
+              get: getter,
+              set: function () {},
+              configurable: true,
+              enumerable: Boolean(activeDesc.enumerable),
+            });
+          }
+        } catch (e) {}
+
+        window.addEventListener(
+          'error',
+          function (event) {
+            if (event && typeof event.filename === 'string' && event.filename.indexOf('chrome-extension://') === 0) {
+              event.preventDefault();
+            }
+          },
+          true
+        );
+      })();
+    </script>
+    <title>Beyazdent Ağız ve Diş Sağlığı Polikliniği | Gaziantep</title>
+    <meta
+      name="description"
+      content="Beyazdent Ağız ve Diş Sağlığı Polikliniği, Gaziantep Şahinbey Binevler'de ağız ve diş sağlığı hizmetleri sunmaktadır. Randevu ve iletişim için bize ulaşın."
+    />
+    <meta
+      name="keywords"
+      content="Beyazdent, Gaziantep diş kliniği, Şahinbey diş hekimi, Binevler diş polikliniği, ağız ve diş sağlığı, Gaziantep implant, gülüş tasarımı"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:site_name" content="Beyazdent Ağız ve Diş Sağlığı Polikliniği" />
+    <meta property="og:title" content="Beyazdent Ağız ve Diş Sağlığı Polikliniği | Gaziantep" />
+    <meta
+      property="og:description"
+      content="Beyazdent Ağız ve Diş Sağlığı Polikliniği, Gaziantep Şahinbey Binevler'de ağız ve diş sağlığı hizmetleri sunmaktadır. Randevu ve iletişim için bize ulaşın."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Beyazdent Ağız ve Diş Sağlığı Polikliniği | Gaziantep" />
+    <meta
+      name="twitter:description"
+      content="Beyazdent Ağız ve Diş Sağlığı Polikliniği, Gaziantep Şahinbey Binevler'de ağız ve diş sağlığı hizmetleri sunmaktadır."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="alternate" hreflang="tr" href="/tr" />
+    <link rel="alternate" hreflang="en" href="/en" />
+    <link rel="alternate" hreflang="ar" href="/ar" />
+    <link rel="alternate" hreflang="x-default" href="/tr" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Dentist",
+        "name": "Beyazdent Ağız ve Diş Sağlığı Polikliniği",
+        "description": "Gaziantep Şahinbey Binevler'de modern diş hekimliği uygulamaları ve hasta odaklı yaklaşımla ağız ve diş sağlığı hizmetleri.",
+        "telephone": "+905309112027",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Binevler, Şht. Emre Bakırcı Cd. No:36/A",
+          "addressLocality": "Şahinbey",
+          "addressRegion": "Gaziantep",
+          "postalCode": "27070",
+          "addressCountry": "TR"
+        },
+        "hasMap": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x1531e16c57319a7d:0xec3f91d66687123c"
+      }
+    </script>
+  </head>
+  <body class="bg-[#F8FAFB] text-[#111827] antialiased selection:bg-[#0D9488]/20 selection:text-[#0B3B49]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
