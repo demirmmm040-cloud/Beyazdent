@@ -21,7 +21,7 @@ export default function App() {
   );
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F8FAFB] text-[#111827]">
+    <div className="min-h-screen flex flex-col bg-[#F8FAFB] text-[#111827] overflow-x-clip">
       <Navbar />
 
       <main className="flex-1">
