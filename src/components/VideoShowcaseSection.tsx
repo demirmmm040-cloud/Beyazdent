@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import { Calendar, MessageCircle, Play, X } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { CLINIC_INFO, CLINIC_VIDEOS, VideoConfigItem } from '../data/clinicData';
@@ -10,18 +10,36 @@ function getEmbedUrl(url: string): string | null {
     /(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{6,})/
   );
   if (ytMatch && ytMatch[1]) {
-    return `https://www.youtube.com/embed/${ytMatch[1]}?autoplay=1&rel=0`;
+    return `https://www.youtube.com/embed/${ytMatch[1]}?autoplay=1&mute=1&rel=0`;
   }
   const vimeoMatch = url.match(/vimeo\.com\/(?:video\/)?(\d+)/);
   if (vimeoMatch && vimeoMatch[1]) {
-    return `https://player.vimeo.com/video/${vimeoMatch[1]}?autoplay=1`;
+    return `https://player.vimeo.com/video/${vimeoMatch[1]}?autoplay=1&muted=1`;
   }
   return null;
+}
+
+function lockVideoMuted(el: HTMLVideoElement | null) {
+  if (!el) return;
+  el.defaultMuted = true;
+  if (!el.muted) el.muted = true;
+  if (el.volume !== 0) el.volume = 0;
 }
 
 export const VideoShowcaseSection: React.FC = () => {
   const { t } = useTranslation();
   const [activeVideo, setActiveVideo] = useState<VideoConfigItem | null>(null);
+  const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    setPrefersReducedMotion(mediaQuery.matches);
+    const onChange = (event: MediaQueryListEvent) => {
+      setPrefersReducedMotion(event.matches);
+    };
+    mediaQuery.addEventListener('change', onChange);
+    return () => mediaQuery.removeEventListener('change', onChange);
+  }, []);
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -41,7 +59,19 @@ export const VideoShowcaseSection: React.FC = () => {
     };
   }, [activeVideo]);
 
+  const handleVideoRef = useCallback((el: HTMLVideoElement | null) => {
+    lockVideoMuted(el);
+  }, []);
+
+  const handleVolumeChange = useCallback(
+    (e: React.SyntheticEvent<HTMLVideoElement>) => {
+      lockVideoMuted(e.currentTarget);
+    },
+    []
+  );
+
   const embedUrl = activeVideo ? getEmbedUrl(activeVideo.videoUrl) : null;
+  const isDirectVideo = Boolean(activeVideo?.videoUrl && !embedUrl);
 
   return (
     <section
@@ -73,35 +103,56 @@ export const VideoShowcaseSection: React.FC = () => {
             const title = t(`videos.items.${video.id}.title`);
             const subtitle = t(`videos.items.${video.id}.subtitle`);
             const durationLabel = t(`videos.items.${video.id}.durationLabel`);
+            const cardEmbedUrl = getEmbedUrl(video.videoUrl);
+            const hasDirectPreview = Boolean(video.videoUrl && !cardEmbedUrl);
 
             return (
               <Reveal
                 key={video.id}
                 delayMs={index * 90}
-                className="w-[82vw] sm:w-[60vw] md:w-auto shrink-0 snap-center"
+                className="w-[78vw] sm:w-[54vw] md:w-auto shrink-0 snap-center"
               >
                 <button
                   type="button"
                   onClick={() => setActiveVideo(video)}
+                  aria-label={title}
                   className="group relative w-full text-start rounded-2xl overflow-hidden bg-[#0B3B49] border border-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#5EEAD4] transition-transform duration-300 hover:-translate-y-1"
                 >
-                  <div className="relative aspect-[4/3] sm:aspect-[16/11] overflow-hidden">
-                    <img
-                      src={video.coverImage}
-                      alt={title}
-                      loading="lazy"
-                      referrerPolicy="no-referrer"
-                      className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-                    />
+                  <div className="relative aspect-[4/5] overflow-hidden bg-[#04181F]">
+                    {hasDirectPreview ? (
+                      <video
+                        ref={handleVideoRef}
+                        src={video.videoUrl}
+                        poster={video.coverImage}
+                        autoPlay={!prefersReducedMotion}
+                        loop
+                        muted
+                        playsInline
+                        preload="metadata"
+                        disablePictureInPicture
+                        onLoadedMetadata={(e) => lockVideoMuted(e.currentTarget)}
+                        onPlay={(e) => lockVideoMuted(e.currentTarget)}
+                        onVolumeChange={handleVolumeChange}
+                        className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                      />
+                    ) : (
+                      <img
+                        src={video.coverImage}
+                        alt={title}
+                        loading="lazy"
+                        referrerPolicy="no-referrer"
+                        className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                      />
+                    )}
                     <div
-                      className="absolute inset-0 bg-gradient-to-t from-[#04181F]/90 via-[#04181F]/30 to-[#04181F]/15 transition-opacity duration-300 group-hover:opacity-90"
+                      className="absolute inset-0 bg-gradient-to-t from-[#04181F]/95 via-[#04181F]/25 to-[#04181F]/10 transition-opacity duration-300 group-hover:opacity-90"
                       aria-hidden="true"
                     />
 
                     <div className="absolute inset-0 flex items-center justify-center">
-                      <span className="flex h-16 w-16 items-center justify-center rounded-full bg-white/95 text-[#0B3B49] shadow-xl transition-all duration-300 group-hover:scale-110 group-hover:bg-[#14B8A6] group-hover:text-white">
+                      <span className="flex h-14 w-14 items-center justify-center rounded-full bg-white/90 text-[#0B3B49] shadow-xl transition-all duration-300 group-hover:scale-110 group-hover:bg-[#14B8A6] group-hover:text-white">
                         <Play
-                          className="w-6 h-6 ms-0.5 fill-current"
+                          className="w-5 h-5 ms-0.5 fill-current"
                           aria-hidden="true"
                         />
                       </span>
@@ -138,7 +189,9 @@ export const VideoShowcaseSection: React.FC = () => {
           onClick={() => setActiveVideo(null)}
         >
           <div
-            className="relative w-full max-w-4xl rounded-2xl bg-[#072630] border border-white/15 overflow-hidden shadow-2xl"
+            className={`relative w-full rounded-2xl bg-[#072630] border border-white/15 overflow-hidden shadow-2xl ${
+              isDirectVideo ? 'max-w-2xl' : 'max-w-4xl'
+            }`}
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between gap-4 px-5 py-4 border-b border-white/10">
@@ -164,7 +217,13 @@ export const VideoShowcaseSection: React.FC = () => {
               </button>
             </div>
 
-            <div className="aspect-video w-full bg-[#04161C] relative">
+            <div
+              className={`w-full bg-[#04161C] relative ${
+                isDirectVideo
+                  ? 'h-[70vh] max-h-[680px] flex items-center justify-center'
+                  : 'aspect-video'
+              }`}
+            >
               {embedUrl ? (
                 <iframe
                   src={embedUrl}
@@ -175,11 +234,18 @@ export const VideoShowcaseSection: React.FC = () => {
                 />
               ) : activeVideo.videoUrl ? (
                 <video
+                  ref={handleVideoRef}
                   src={activeVideo.videoUrl}
                   poster={activeVideo.coverImage}
                   controls
                   autoPlay
+                  loop
+                  muted
                   playsInline
+                  controlsList="nodownload noplaybackrate"
+                  onLoadedMetadata={(e) => lockVideoMuted(e.currentTarget)}
+                  onPlay={(e) => lockVideoMuted(e.currentTarget)}
+                  onVolumeChange={handleVolumeChange}
                   className="h-full w-full object-contain"
                 />
               ) : (

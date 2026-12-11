@@ -9,9 +9,12 @@
 // ============================================================================
 // 1. VİDEO BAĞLANTILARI (Doğrudan MP4, YouTube veya Vimeo URL'si girebilirsiniz)
 // ============================================================================
-export const VIDEO_1_URL = '';
-export const VIDEO_2_URL = '';
-export const VIDEO_3_URL = '';
+export const VIDEO_1_URL =
+  '/assets/aistudio/vidssave.com_Scaling_teeth_from_tartar_and_calculus__dental__satisfying_720P_0b794cf0.mp4';
+export const VIDEO_2_URL =
+  '/assets/aistudio/vidssave.com_How_Dentists_Rebuild_a_Damaged_Tooth___720P_d15e2484.mp4';
+export const VIDEO_3_URL =
+  '/assets/aistudio/vidssave.com_Scaling_tartar_and_calculus__dental__dentist__dentistry_1080P_c3fe4623.mp4';
 
 // ============================================================================
 // 2. KLİNİK TEMEL BİLGİLERİ VE MERKEZİ WHATSAPP AYARLARI (DİLE GÖRE DEĞİŞMEZ)
@@ -113,13 +116,13 @@ export const CLINIC_VIDEOS: VideoConfigItem[] = [
   {
     id: 'video-1',
     indexLabel: '01',
-    coverImage: CLINIC_IMAGES.reception,
+    coverImage: CLINIC_IMAGES.gumCare,
     videoUrl: VIDEO_1_URL,
   },
   {
     id: 'video-2',
     indexLabel: '02',
-    coverImage: CLINIC_IMAGES.lobbyEntrance,
+    coverImage: CLINIC_IMAGES.filling,
     videoUrl: VIDEO_2_URL,
   },
   {

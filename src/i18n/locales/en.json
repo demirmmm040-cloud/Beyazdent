@@ -37,29 +37,29 @@
     "doctorsLabel": "Dental Team"
   },
   "videos": {
-    "kicker": "Clinic Video Tour",
-    "title": "Discover the Beyazdent Atmosphere",
-    "subtitle": "Take a closer look at our welcoming clinic space, sunlit treatment rooms, and patient care environment in Şahinbey.",
+    "kicker": "Sample Clinical Procedures",
+    "title": "Watch Our Dental Treatments in Action",
+    "subtitle": "Explore sample procedure clips showcasing ultrasonic tartar scaling and restorative composite tooth care.",
     "closeModal": "Close video window",
-    "previewBadge": "Clinic Tour Preview",
-    "previewText": "Once the clinic presentation video is linked, it will play directly here. You can contact our team or submit an appointment request using the links below.",
+    "previewBadge": "Clinical Procedure Preview",
+    "previewText": "You can contact our team or submit an appointment request using the links below for more information about these procedures.",
     "bookBtn": "Book an Appointment",
     "askWhatsappBtn": "Ask via WhatsApp",
     "items": {
       "video-1": {
-        "title": "Get to Know Beyazdent",
-        "subtitle": "Our clinic entrance, reception desk, and welcoming patient arrival area.",
-        "durationLabel": "Clinic Overview"
+        "title": "Ultrasonic Tartar & Calculus Scaling",
+        "subtitle": "Gentle ultrasonic removal of hardened tartar and plaque buildup along posterior teeth.",
+        "durationLabel": "Periodontal Care"
       },
       "video-2": {
-        "title": "Inside Our Clinic",
-        "subtitle": "Spacious waiting areas and modern interior design in Binevler, Şahinbey.",
-        "durationLabel": "Interior Tour"
+        "title": "Damaged Tooth Restoration & Filling",
+        "subtitle": "Step-by-step decay removal, layered composite resin placement, light curing, and final polishing.",
+        "durationLabel": "Restorative Care"
       },
       "video-3": {
-        "title": "Journey to Healthy Smiles",
-        "subtitle": "Bright, naturally lit treatment suites and attentive clinical care.",
-        "durationLabel": "Treatment Suites"
+        "title": "Precision Plaque & Tartar Removal",
+        "subtitle": "Careful scaling of calculus deposits along the lower anterior lingual surfaces to support gum health.",
+        "durationLabel": "Scaling Procedure"
       }
     }
   },

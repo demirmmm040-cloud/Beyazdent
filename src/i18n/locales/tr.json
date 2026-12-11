@@ -37,29 +37,29 @@
     "doctorsLabel": "Hekim Kadromuz"
   },
   "videos": {
-    "kicker": "Klinik Video Turu",
-    "title": "Beyazdent Atmosferini Hareketli Görüntülerle Keşfedin",
-    "subtitle": "Kliniğimizin girişinden tedavi odalarına kadar uzanan özenli mimarisini ve hasta karşılama yaklaşımımızı yakından görün.",
+    "kicker": "Örnek Tedavi Uygulamaları",
+    "title": "Klinik İşlemlerimizi Yakından İzleyin",
+    "subtitle": "Diş taşı temizliği ve restoratif diş tedavisi süreçlerimizden örnek uygulama görüntülerini inceleyebilirsiniz.",
     "closeModal": "Video penceresini kapat",
-    "previewBadge": "Klinik Tanıtım Önizlemesi",
-    "previewText": "Kliniğimizin tanıtım videosu eklendiğinde bu alanda doğrudan oynatılacaktır. Polikliniğimiz hakkında bilgi almak veya randevu talep etmek için aşağıdaki bağlantıları kullanabilirsiniz.",
+    "previewBadge": "Tedavi Uygulama Önizlemesi",
+    "previewText": "Tedavi uygulaması hakkında detaylı bilgi almak veya randevu talep etmek için aşağıdaki bağlantıları kullanabilirsiniz.",
     "bookBtn": "Randevu Oluştur",
     "askWhatsappBtn": "WhatsApp ile Sor",
     "items": {
       "video-1": {
-        "title": "Beyazdent'i Yakından Tanıyın",
-        "subtitle": "Poliklinik girişimiz, danışma alanımız ve hasta karşılama düzenimiz.",
-        "durationLabel": "Klinik Tanıtımı"
+        "title": "Ultrasonik Diş Taşı Temizliği",
+        "subtitle": "Arka diş yüzeylerindeki tartar ve plak birikimlerinin ultrasonik cihaz ile hassas şekilde temizlenmesi.",
+        "durationLabel": "Diş Eti Bakımı"
       },
       "video-2": {
-        "title": "Kliniğimizden Görüntüler",
-        "subtitle": "Şahinbey Binevler’deki ferah bekleme alanı ve klinik atmosferimiz.",
-        "durationLabel": "İç Mekân Turu"
+        "title": "Hasarlı Diş Onarımı ve Dolgu",
+        "subtitle": "Çürük dokunun temizlenmesi, katmanlı kompozit dolgu uygulaması ve dişin doğal formuna kavuşturulması.",
+        "durationLabel": "Restoratif Tedavi"
       },
       "video-3": {
-        "title": "Sağlıklı Gülüşlere Yolculuk",
-        "subtitle": "Gün ışığı alan tedavi odalarımız ve özenli klinik süreçlerimiz.",
-        "durationLabel": "Tedavi Alanları"
+        "title": "Detaylı Plak ve Tartar Temizliği",
+        "subtitle": "Alt ön dişlerin iç yüzeylerinde biriken diş taşlarının diş eti sağlığını koruyarak uzaklaştırılması.",
+        "durationLabel": "Detartraj İşlemi"
       }
     }
   },
